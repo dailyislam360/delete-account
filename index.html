@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official page to request deletion of your Daily Islam account or personal data in-app or by email." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#08584c" />
+  <title>Delete Your Daily Islam Account</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <style>
+    :root {
+      --cream: #e9e6da;
+      --paper: #ffffff;
+      --paper-subtle: #f6f4ee;
+      --header-bg: #faf9f4;
+      --green: #08584c;
+      --green-dark: #063f37;
+      --green-tint: #eef4f2;
+      --ink: #1a211f;
+      --ink-secondary: #485451;
+      --ink-muted: #64706c;
+      --rule: #d5cfc0;
+      --rule-light: #e7e2d5;
+      --accent-line: #8f7234;
+      --danger-ink: #8a2c24;
+      --danger-line: #d8b5b0;
+      --danger-bg: #faf4f3;
+      --font-latin: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-bn: "Nirmala UI", "Noto Sans Bengali", "Vrinda", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-ar: "Segoe UI", Tahoma, "Noto Sans Arabic", "Arabic Typesetting", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--cream);
+      color: var(--ink);
+      font-family: var(--font-latin);
+      font-size: 15.5px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    html[lang="bn"] body {
+      font-family: var(--font-bn);
+      line-height: 1.72;
+    }
+
+    html[lang="ar"] body {
+      font-family: var(--font-ar);
+      line-height: 1.8;
+    }
+
+    /* Solid brand top rule & flat editorial header */
+    .top-stripe {
+      height: 4px;
+      background-color: var(--green);
+    }
+
+    .site-header {
+      background-color: var(--header-bg);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+      border: 1px solid var(--rule);
+      object-fit: cover;
+      background-color: #ffffff;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .brand-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--green-dark);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Flat segmented language switcher */
+    .lang-nav {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      overflow: hidden;
+      background-color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      border-inline-start: 1px solid var(--rule-light);
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 13px;
+      cursor: pointer;
+      line-height: 1.2;
+    }
+
+    .lang-btn:first-child {
+      border-inline-start: 0;
+    }
+
+    .lang-btn:hover {
+      background-color: var(--paper-subtle);
+      color: var(--green-dark);
+    }
+
+    .lang-btn:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: -2px;
+    }
+
+    .lang-btn.active {
+      background-color: var(--green);
+      color: #ffffff;
+      border-inline-start-color: var(--green);
+    }
+
+    /* Main document sheet */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+
+    .document {
+      background-color: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .doc-header {
+      padding: 32px 32px 24px;
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin: 0 0 10px;
+    }
+
+    html[lang="bn"] .kicker,
+    html[lang="ar"] .kicker {
+      letter-spacing: 0;
+      text-transform: none;
+      font-size: 13px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(25px, 3.8vw, 32px);
+      line-height: 1.25;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    html[lang="ar"] h1,
+    html[lang="bn"] h1 {
+      letter-spacing: 0;
+    }
+
+    .lead {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      max-width: 100%;
+    }
+
+    /* Metadata strip */
+    .meta-bar {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-bottom: 1px solid var(--rule);
+      background-color: var(--paper-subtle);
+    }
+
+    .meta-cell {
+      padding: 14px 20px;
+      border-inline-start: 1px solid var(--rule-light);
+    }
+
+    .meta-cell:first-child {
+      border-inline-start: 0;
+      padding-inline-start: 32px;
+    }
+
+    .meta-cell:last-child {
+      padding-inline-end: 32px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 2px;
+    }
+
+    .meta-value {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .meta-value a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    .meta-value a:hover {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* Sections */
+    .doc-section {
+      padding: 28px 32px;
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .doc-section:last-child {
+      border-bottom: 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 19px;
+      line-height: 1.35;
+      font-weight: 700;
+      color: var(--green-dark);
+    }
+
+    .tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--green-dark);
+      background-color: var(--green-tint);
+      border: 1px solid #c2d7d1;
+      padding: 2px 9px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .tag-muted {
+      color: var(--ink-secondary);
+      background-color: var(--paper-subtle);
+      border-color: var(--rule);
+    }
+
+    .section-desc {
+      margin: 0 0 18px;
+      color: var(--ink-secondary);
+      font-size: 15px;
+    }
+
+    /* Numbered steps (Option 1) */
+    .step-list {
+      list-style: none;
+      margin: 0 0 16px;
+      padding: 0;
+      border: 1px solid var(--rule-light);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 13px 16px;
+      border-top: 1px solid var(--rule-light);
+      background-color: #ffffff;
+      font-size: 14.5px;
+    }
+
+    .step-item:first-child {
+      border-top: 0;
+    }
+
+    .step-num {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 4px;
+      border: 1px solid var(--green);
+      color: var(--green);
+      font-size: 12.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+      background-color: var(--green-tint);
+    }
+
+    .path-line {
+      margin: 0;
+      padding: 10px 14px;
+      background-color: var(--paper-subtle);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .path-code {
+      font-weight: 700;
+      color: var(--green-dark);
+    }
+
+    /* Email request key-value table (Option 2) */
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--rule);
+      margin-bottom: 18px;
+      font-size: 14.5px;
+    }
+
+    .info-table th,
+    .info-table td {
+      padding: 11px 14px;
+      text-align: start;
+      vertical-align: top;
+      border-top: 1px solid var(--rule-light);
+    }
+
+    .info-table tr:first-child th,
+    .info-table tr:first-child td {
+      border-top: 0;
+    }
+
+    .info-table th {
+      width: 30%;
+      background-color: var(--paper-subtle);
+      font-weight: 600;
+      color: var(--ink-secondary);
+      border-inline-end: 1px solid var(--rule-light);
+    }
+
+    .info-table td {
+      color: var(--ink);
+    }
+
+    .req-list {
+      margin: 0;
+      padding-inline-start: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .status-note {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.25;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background-color: var(--green);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--green-dark);
+    }
+
+    .btn-outline {
+      background-color: #ffffff;
+      color: var(--green-dark);
+      border-color: var(--green);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--green-tint);
+    }
+
+    /* Verification callout */
+    .callout {
+      padding: 16px 18px;
+      background-color: #fbf9f2;
+      border: 1px solid var(--rule);
+      border-inline-start: 4px solid var(--accent-line);
+      border-radius: 6px;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+
+    .callout strong {
+      color: var(--ink);
+    }
+
+    /* Data deleted vs retained */
+    .data-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .data-panel {
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 20px;
+      background-color: var(--paper-subtle);
+    }
+
+    .data-panel-delete {
+      border-color: var(--danger-line);
+      background-color: var(--danger-bg);
+    }
+
+    .data-panel h3 {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--green-dark);
+    }
+
+    .data-panel-delete h3 {
+      color: var(--danger-ink);
+    }
+
+    .plain-list {
+      margin: 0;
+      padding-inline-start: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .inline-link {
+      color: var(--green);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .inline-link:hover {
+      color: var(--green-dark);
+    }
+
+    /* Footer */
+    .site-footer {
+      max-width: 820px;
+      margin: 22px auto 0;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .site-footer a {
+      color: var(--green-dark);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .site-footer a:hover {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      inset-inline-start: 50%;
+      bottom: 22px;
+      transform: translateX(-50%);
+      background-color: var(--ink);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease;
+      z-index: 50;
+    }
+
+    html[dir="rtl"] .toast {
+      transform: translateX(50%);
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        padding: 18px 14px 42px;
+      }
+
+      .doc-header,
+      .doc-section {
+        padding: 22px 18px;
+      }
+
+      .meta-bar {
+        grid-template-columns: 1fr;
+      }
+
+      .meta-cell,
+      .meta-cell:first-child,
+      .meta-cell:last-child {
+        padding: 11px 18px;
+        border-inline-start: 0;
+        border-top: 1px solid var(--rule-light);
+      }
+
+      .meta-cell:first-child {
+        border-top: 0;
+      }
+
+      .data-columns {
+        grid-template-columns: 1fr;
+      }
+
+      .info-table,
+      .info-table tbody,
+      .info-table tr,
+      .info-table th,
+      .info-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .info-table th {
+        border-inline-end: 0;
+        border-bottom: 0;
+        padding-bottom: 4px;
+      }
+
+      .info-table td {
+        border-top: 0;
+        padding-top: 2px;
+      }
+
+      .info-table tr + tr th {
+        border-top: 1px solid var(--rule-light);
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-stripe" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-icon" src="icon.png" width="40" height="40" alt="Daily Islam" />
+        <span class="brand-meta">
+          <span class="brand-name">Daily Islam</span>
+          <span class="brand-sub" data-i18n="brandSub">Account &amp; Data Deletion</span>
+        </span>
+      </a>
+
+      <nav class="lang-nav" aria-label="Language">
+        <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" id="btn-bn" onclick="setLang('bn')" aria-pressed="false">বাংলা</button>
+        <button type="button" class="lang-btn" id="btn-ar" onclick="setLang('ar')" aria-pressed="false">العربية</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <article class="document">
+      <div class="doc-header">
+        <p class="kicker" data-i18n="kicker">Progga Foundation · Daily Islam</p>
+        <h1 data-i18n="heroTitle">Delete Your Daily Islam Account</h1>
+        <p class="lead" data-i18n="heroDesc">
+          You can permanently delete your Daily Islam account directly inside the app or request deletion of your account or specific personal data by email.
+        </p>
+      </div>
+
+      <div class="meta-bar">
+        <div class="meta-cell">
+          <span class="meta-label" data-i18n="metaTimeLabel">Processing time</span>
+          <span class="meta-value" data-i18n="metaTimeVal">Within 30 days</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label" data-i18n="metaEmailLabel">Support email</span>
+          <span class="meta-value"><a href="mailto:dailyislam.org@gmail.com,proggafoundationapp@gmail.com?subject=Account%20Deletion%20Request">dailyislam.org@gmail.com</a><br><a href="mailto:dailyislam.org@gmail.com,proggafoundationapp@gmail.com?subject=Account%20Deletion%20Request">proggafoundationapp@gmail.com</a></span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label" data-i18n="metaPolicyLabel">Documentation</span>
+          <span class="meta-value"><a href="https://privacy.dailyislam.org/" target="_blank" rel="noopener noreferrer" data-i18n="privacyLinkText">Privacy Policy</a></span>
+        </div>
+      </div>
+
+      <!-- Option 1: In-app -->
+      <section class="doc-section" aria-labelledby="opt1-title">
+        <div class="section-head">
+          <h2 id="opt1-title" data-i18n="opt1Title">Option 1: Delete inside the app</h2>
+          <span class="tag" data-i18n="opt1Tag">Recommended · Fastest</span>
+        </div>
+        <p class="section-desc" data-i18n="opt1Intro">
+          If the Daily Islam app is still installed on your device and you can sign in, delete your account directly:
+        </p>
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-num" data-step="0">1</span>
+            <span data-i18n="opt1Step1">Open the <strong>Daily Islam</strong> app and sign in to the account you want to remove.</span>
+          </li>
+          <li class="step-item">
+            <span class="step-num" data-step="1">2</span>
+            <span data-i18n="opt1Step2">Tap the <strong>Settings</strong> tab in the bottom navigation bar.</span>
+          </li>
+          <li class="step-item">
+            <span class="step-num" data-step="2">3</span>
+            <span data-i18n="opt1Step3">Scroll to the Account section and select <strong>Delete Account</strong>.</span>
+          </li>
+          <li class="step-item">
+            <span class="step-num" data-step="3">4</span>
+            <span data-i18n="opt1Step4">Review the notice and tap <strong>Delete</strong> to permanently remove your account.</span>
+          </li>
+        </ol>
+        <p class="path-line">
+          <span data-i18n="opt1PathLabel">App path:</span>
+          <span class="path-code" data-i18n="opt1Path">Settings &gt; Delete Account</span>
+        </p>
+      </section>
+
+      <!-- Option 2: Email -->
+      <section class="doc-section" aria-labelledby="opt2-title">
+        <div class="section-head">
+          <h2 id="opt2-title" data-i18n="opt2Title">Option 2: Request deletion by email</h2>
+          <span class="tag tag-muted" data-i18n="opt2Tag">Without the app</span>
+        </div>
+        <p class="section-desc" data-i18n="opt2Intro">
+          If you have uninstalled the app or no longer have access to sign in, send an email to our team with the details below.
+        </p>
+
+        <table class="info-table">
+          <tbody>
+            <tr>
+              <th data-i18n="tblTo">To</th>
+              <td><strong>dailyislam.org@gmail.com</strong></td>
+            </tr>
+            <tr>
+              <th data-i18n="tblSubject">Subject</th>
+              <td><strong>Account Deletion Request</strong></td>
+            </tr>
+            <tr>
+              <th data-i18n="tblRequired">Required details</th>
+              <td>
+                <ul class="req-list">
+                  <li data-i18n="req1">Account email address or mobile number</li>
+                  <li data-i18n="req2">Request type: full account deletion or specific data deletion only</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th data-i18n="tblOptional">Optional details</th>
+              <td>
+                <ul class="req-list">
+                  <li data-i18n="optA">Full name</li>
+                  <li data-i18n="optB">Reason for deletion</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="actions">
+          <a id="mailtoBtn" class="btn btn-primary" href="mailto:dailyislam.org@gmail.com,proggafoundationapp@gmail.com?subject=Account%20Deletion%20Request">
+            <span data-i18n="btnEmail">Email Deletion Request</span>
+          </a>
+          <button type="button" class="btn btn-outline" onclick="copyEmail()">
+            <span data-i18n="btnCopy">Copy Email Address</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Verification & Timeline -->
+      <section class="doc-section" aria-labelledby="verify-title">
+        <div class="callout">
+          <strong id="verify-title" data-i18n="verifyTitle">Verification &amp; processing time</strong><br />
+          <span data-i18n="verifyText">
+            To prevent unauthorized deletion requests, we may ask you to verify ownership of the email address or mobile number linked to the account. After verification, requests are completed within <strong>30 days</strong>, and we send a confirmation reply.
+          </span>
+        </div>
+      </section>
+
+      <!-- Deleted vs Retained -->
+      <section class="doc-section" aria-labelledby="data-title">
+        <h2 id="data-title" data-i18n="dataTitle">What is deleted and what may be kept</h2>
+        <div class="data-columns">
+          <div class="data-panel data-panel-delete">
+            <h3 data-i18n="deletedHeading">Permanently deleted</h3>
+            <ul class="plain-list">
+              <li data-i18n="del1">Account profile details (name, email address, phone number, profile photo)</li>
+              <li data-i18n="del2">Login credentials and active session tokens</li>
+              <li data-i18n="del3">Cloud-synced bookmarks, notes, quiz history, and personal records</li>
+              <li data-i18n="del4">Local account cache on the device (when deleted inside the app)</li>
+            </ul>
+          </div>
+          <div class="data-panel">
+            <h3 data-i18n="keptHeading">May be retained</h3>
+            <ul class="plain-list">
+              <li data-i18n="kept1">Legally required book order, billing, or donation transaction records (tax, audit, or accounting rules)</li>
+              <li data-i18n="kept2">Anonymized, aggregated analytics, crash diagnostics, or security logs that cannot identify you</li>
+              <li data-i18n="kept3">Records required for fraud prevention or compliance with applicable law</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Data-only deletion -->
+      <section class="doc-section" aria-labelledby="partial-title">
+        <h2 id="partial-title" data-i18n="partialTitle">Delete specific data only (keep your account)</h2>
+        <p class="section-desc" style="margin: 10px 0 0;" data-i18n="partialText">
+          To delete only specific personal data (such as your profile photo, saved records, or feedback history) without deleting your entire account, email <a class="inline-link" href="mailto:dailyislam.org@gmail.com,proggafoundationapp@gmail.com?subject=Account%20Deletion%20Request">dailyislam.org@gmail.com</a> with the subject <strong>Account Deletion Request</strong> and list the items to remove. You can also turn off Analytics and Crashlytics anytime in the app under <strong>Settings</strong>. For full details, read our <a class="inline-link" href="https://privacy.dailyislam.org/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
+        </p>
+      </section>
+    </article>
+
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://privacy.dailyislam.org/" target="_blank" rel="noopener noreferrer" data-i18n="privacyLinkText">Privacy Policy</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:dailyislam.org@gmail.com,proggafoundationapp@gmail.com?subject=Account%20Deletion%20Request">dailyislam.org@gmail.com</a>
+      </div>
+      <div data-i18n="footerCopy">© 2026 Daily Islam · Progga Foundation</div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var EMAIL = "dailyislam.org@gmail.com,proggafoundationapp@gmail.com";
+      var SUBJECT = "Account Deletion Request";
+
+      var i18n = {
+        en: {
+          dir: "ltr",
+          pageTitle: "Delete Your Daily Islam Account",
+          brandSub: "Account & Data Deletion",
+          kicker: "Progga Foundation · Daily Islam",
+          heroTitle: "Delete Your Daily Islam Account",
+          heroDesc: "You can permanently delete your Daily Islam account directly inside the app or request deletion of your account or specific personal data by email.",
+          metaTimeLabel: "Processing time",
+          metaTimeVal: "Within 30 days",
+          metaEmailLabel: "Support email",
+          metaPolicyLabel: "Documentation",
+          privacyLinkText: "Privacy Policy",
+          opt1Title: "Option 1: Delete inside the app",
+          opt1Tag: "Recommended · Fastest",
+          opt1Intro: "If the Daily Islam app is still installed on your device and you can sign in, delete your account directly:",
+          opt1Step1: "Open the <strong>Daily Islam</strong> app and sign in to the account you want to remove.",
+          opt1Step2: "Tap the <strong>Settings</strong> tab in the bottom navigation bar.",
+          opt1Step3: "Scroll to the Account section and select <strong>Delete Account</strong>.",
+          opt1Step4: "Review the notice and tap <strong>Delete</strong> to permanently remove your account.",
+          opt1PathLabel: "App path:",
+          opt1Path: "Settings › Delete Account",
+          opt2Title: "Option 2: Request deletion by email",
+          opt2Tag: "Without the app",
+          opt2Intro: "If you have uninstalled the app or no longer have access to sign in, send an email to our team with the details below.",
+          tblTo: "To",
+          tblSubject: "Subject",
+          tblRequired: "Required details",
+          tblOptional: "Optional details",
+          req1: "Account email address or mobile number",
+          req2: "Request type: full account deletion or specific data deletion only",
+          optA: "Full name",
+          optB: "Reason for deletion",
+          btnEmail: "Email Deletion Request",
+          btnCopy: "Copy Email Address",
+          verifyTitle: "Verification & processing time",
+          verifyText: "To prevent unauthorized deletion requests, we may ask you to verify ownership of the email address or mobile number linked to the account. After verification, requests are completed within <strong>30 days</strong>, and we send a confirmation reply.",
+          dataTitle: "What is deleted and what may be kept",
+          deletedHeading: "Permanently deleted",
+          del1: "Account profile details (name, email address, phone number, profile photo)",
+          del2: "Login credentials and active session tokens",
+          del3: "Cloud-synced bookmarks, notes, quiz history, and personal records",
+          del4: "Local account cache on the device (when deleted inside the app)",
+          keptHeading: "May be retained",
+          kept1: "Legally required book order, billing, or donation transaction records (tax, audit, or accounting rules)",
+          kept2: "Anonymized, aggregated analytics, crash diagnostics, or security logs that cannot identify you",
+          kept3: "Records required for fraud prevention or compliance with applicable law",
+          partialTitle: "Delete specific data only (keep your account)",
+          partialText: 'To delete only specific personal data (such as your profile photo, saved records, or feedback history) without deleting your entire account, email <a class="inline-link" href="mailto:dailyislam.org@gmail.com,proggafoundationapp@gmail.com?subject=Account%20Deletion%20Request">dailyislam.org@gmail.com</a> with the subject <strong>Account Deletion Request</strong> and list the items to remove. You can also turn off Analytics and Crashlytics anytime in the app under <strong>Settings</strong>. For full details, read our <a class="inline-link" href="https://privacy.dailyislam.org/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.',
+          footerCopy: "© 2026 Daily Islam · Progga Foundation",
+          copied: "Email address copied",
+          steps: ["1", "2", "3", "4"],
+          langAria: "Language",
+          mailtoBody:
+            "Assalamu Alaikum Daily Islam Team,\n\n" +
+            "I would like to request deletion of my account / data.\n\n" +
+            "Account email or mobile: [enter here]\n" +
+            "Request type (Full account / Specific data only): [enter here]\n" +
+            "Specific data (if data-only): [optional]\n" +
+            "Full name: [optional]\n" +
+            "Reason: [optional]\n\n" +
+            "Please confirm once verified and completed.\n\nThank you."
+        },
+        bn: {
+          dir: "ltr",
+          pageTitle: "আপনার Daily Islam অ্যাকাউন্ট মুছে ফেলুন",
+          brandSub: "অ্যাকাউন্ট ও ডাটা ডিলিট",
+          kicker: "প্রজ্ঞা ফাউন্ডেশন · Daily Islam",
+          heroTitle: "আপনার Daily Islam অ্যাকাউন্ট মুছে ফেলুন",
+          heroDesc: "আপনি সরাসরি অ্যাপের ভেতর থেকে স্থায়ীভাবে অ্যাকাউন্ট মুছে ফেলতে পারেন অথবা ইমেইলের মাধ্যমে অ্যাকাউন্ট বা নির্দিষ্ট ব্যক্তিগত ডাটা মুছে ফেলার অনুরোধ করতে পারেন।",
+          metaTimeLabel: "সম্পন্ন হওয়ার সময়",
+          metaTimeVal: "৩০ দিনের মধ্যে",
+          metaEmailLabel: "সাপোর্ট ইমেইল",
+          metaPolicyLabel: "ডকুমেন্টেশন",
+          privacyLinkText: "প্রাইভেসি পলিসি",
+          opt1Title: "পদ্ধতি ১: সরাসরি অ্যাপ থেকে মুছে ফেলুন",
+          opt1Tag: "সবচেয়ে দ্রুত",
+          opt1Intro: "অ্যাপটি ফোনে ইনস্টল ও সাইন-ইন করা থাকলে সরাসরি নিচের ধাপগুলো অনুসরণ করে অ্যাকাউন্ট মুছে ফেলুন:",
+          opt1Step1: "<strong>Daily Islam</strong> অ্যাপ খুলুন এবং যে অ্যাকাউন্টটি মুছতে চান তাতে সাইন-ইন করুন।",
+          opt1Step2: "নিচের নেভিগেশন বার থেকে <strong>Settings (সেটিংস)</strong> ট্যাবে যান।",
+          opt1Step3: "Account সেকশনে স্ক্রল করে <strong>Delete Account</strong> নির্বাচন করুন।",
+          opt1Step4: "সতর্কবার্তা পড়ে স্থায়ীভাবে মুছে ফেলতে <strong>Delete</strong> ট্যাপ করুন।",
+          opt1PathLabel: "অ্যাপ পাথ:",
+          opt1Path: "Settings › Delete Account",
+          opt2Title: "পদ্ধতি ২: ইমেইলের মাধ্যমে অনুরোধ পাঠান",
+          opt2Tag: "অ্যাপ ছাড়াই",
+          opt2Intro: "অ্যাপ আনইনস্টল করে থাকলে বা সাইন-ইন করতে না পারলে নিচের তথ্যসহ আমাদের টিমকে ইমেইল পাঠান।",
+          tblTo: "ইমেইল ঠিকানা",
+          tblSubject: "বিষয় (Subject)",
+          tblRequired: "প্রয়োজনীয় তথ্য",
+          tblOptional: "ঐচ্ছিক তথ্য",
+          req1: "অ্যাকাউন্টে নিবন্ধিত ইমেইল বা মোবাইল নম্বর",
+          req2: "অনুরোধের ধরন: সম্পূর্ণ অ্যাকাউন্ট নাকি শুধু নির্দিষ্ট ডাটা ডিলিট",
+          optA: "পূর্ণ নাম",
+          optB: "মুছে ফেলার কারণ",
+          btnEmail: "ডিলিট রিকোয়েস্ট ইমেইল পাঠান",
+          btnCopy: "ইমেইল কপি করুন",
+          verifyTitle: "পরিচয় যাচাই ও প্রক্রিয়াকরণের সময়",
+          verifyText: "অননুমোদিত অনুরোধ রোধে আমরা অ্যাকাউন্টের সাথে যুক্ত ইমেইল বা মোবাইল নম্বরের মালিকানা যাচাই করতে পারি। যাচাই শেষে <strong>৩০ দিনের</strong> মধ্যে অনুরোধ সম্পন্ন করে ইমেইলে নিশ্চিতকরণ জানানো হয়।",
+          dataTitle: "কী মুছে যাবে এবং কী সংরক্ষিত থাকতে পারে",
+          deletedHeading: "স্থায়ীভাবে মুছে ফেলা হবে",
+          del1: "অ্যাকাউন্ট প্রোফাইল তথ্য (নাম, ইমেইল, ফোন নম্বর ও প্রোফাইল ছবি)",
+          del2: "লগইন তথ্য ও সক্রিয় সেশন টোকেন",
+          del3: "ক্লাউড-সিঙ্ক করা বুকমার্ক, নোট, কুইজ ইতিহাস ও ব্যক্তিগত রেকর্ড",
+          del4: "ডিভাইসের লোকাল অ্যাকাউন্ট ক্যাশ (অ্যাপ থেকে ডিলিট করলে)",
+          keptHeading: "সংরক্ষিত থাকতে পারে",
+          kept1: "আইনগত কারণে প্রয়োজনীয় বই অর্ডার, বিলিং বা ডোনেশন লেনদেনের রেকর্ড (ট্যাক্স, অডিট বা হিসাবরক্ষণের জন্য)",
+          kept2: "বেনামী (anonymized) ও সমষ্টিগত অ্যানালিটিক্স, ক্র্যাশ ডায়াগনস্টিক্স বা নিরাপত্তা লগ (যা দিয়ে আপনাকে শনাক্ত করা যায় না)",
+          kept3: "জালিয়াতি প্রতিরোধ বা প্রযোজ্য আইন মেনে চলার জন্য অত্যাবশ্যক রেকর্ড",
+          partialTitle: "অ্যাকাউন্ট রেখে শুধু নির্দিষ্ট ডাটা মুছতে চান?",
+          partialText: 'অ্যাকাউন্ট না মুছে শুধু নির্দিষ্ট ব্যক্তিগত ডাটা (যেমন প্রোফাইল ছবি, সংরক্ষিত রেকর্ড বা ফিডব্যাক ইতিহাস) মুছতে চাইলে <strong>Account Deletion Request</strong> বিষয় দিয়ে <a class="inline-link" href="mailto:dailyislam.org@gmail.com,proggafoundationapp@gmail.com?subject=Account%20Deletion%20Request">dailyislam.org@gmail.com</a> ঠিকানায় কোন ডাটা মুছতে চান তা লিখে পাঠান। এছাড়া অ্যাপের <strong>Settings</strong> থেকে যেকোনো সময় Analytics ও Crashlytics বন্ধ রাখতে পারেন। বিস্তারিত জানতে <a class="inline-link" href="https://privacy.dailyislam.org/" target="_blank" rel="noopener noreferrer">প্রাইভেসি পলিসি</a> দেখুন।',
+          footerCopy: "© ২০২৬ Daily Islam · প্রজ্ঞা ফাউন্ডেশন",
+          copied: "ইমেইল ঠিকানা কপি হয়েছে",
+          steps: ["১", "২", "৩", "৪"],
+          langAria: "ভাষা নির্বাচন",
+          mailtoBody:
+            "আসসালামু আলাইকুম Daily Islam টিম,\n\n" +
+            "আমি আমার অ্যাকাউন্ট / নির্দিষ্ট ডাটা মুছে ফেলার অনুরোধ করছি।\n\n" +
+            "নিবন্ধিত ইমেইল বা মোবাইল নম্বর: [এখানে লিখুন]\n" +
+            "অনুরোধের ধরন (সম্পূর্ণ অ্যাকাউন্ট / শুধু নির্দিষ্ট ডাটা): [এখানে লিখুন]\n" +
+            "নির্দিষ্ট ডাটা (প্রযোজ্য হলে): [ঐচ্ছিক]\n" +
+            "পূর্ণ নাম: [ঐচ্ছিক]\n" +
+            "কারণ: [ঐচ্ছিক]\n\n" +
+            "যাচাই ও প্রক্রিয়াকরণ সম্পন্ন হলে অনুগ্রহ করে নিশ্চিত করবেন।\n\nধন্যবাদ।"
+        },
+        ar: {
+          dir: "rtl",
+          pageTitle: "حذف حسابك في Daily Islam",
+          brandSub: "حذف الحساب والبيانات",
+          kicker: "Progga Foundation · Daily Islam",
+          heroTitle: "حذف حسابك في Daily Islam",
+          heroDesc: "يمكنك حذف حسابك في Daily Islam نهائياً من داخل التطبيق مباشرةً، أو إرسال طلب عبر البريد الإلكتروني لحذف الحساب أو بيانات شخصية محددة.",
+          metaTimeLabel: "مدة المعالجة",
+          metaTimeVal: "خلال ٣٠ يوماً",
+          metaEmailLabel: "بريد الدعم",
+          metaPolicyLabel: "الوثائق",
+          privacyLinkText: "سياسة الخصوصية",
+          opt1Title: "الخيار ١: الحذف من داخل التطبيق",
+          opt1Tag: "مُوصى به · الأسرع",
+          opt1Intro: "إذا كان تطبيق Daily Islam لا يزال مثبتاً على جهازك ويمكنك تسجيل الدخول، فاحذف حسابك مباشرةً:",
+          opt1Step1: "افتح تطبيق <strong>Daily Islam</strong> وتأكد من تسجيل الدخول إلى الحساب المراد حذفه.",
+          opt1Step2: "اضغط على تبويب <strong>Settings (الإعدادات)</strong> في شريط التنقل السفلي.",
+          opt1Step3: "انتقل إلى قسم الحساب واختر <strong>Delete Account (حذف الحساب)</strong>.",
+          opt1Step4: "اطّلع على التنبيه واضغط <strong>Delete (حذف)</strong> لتأكيد الحذف النهائي.",
+          opt1PathLabel: "المسار داخل التطبيق:",
+          opt1Path: '<bdi dir="ltr">Settings › Delete Account</bdi>',
+          opt2Title: "الخيار ٢: طلب الحذف عبر البريد الإلكتروني",
+          opt2Tag: "دون الحاجة للتطبيق",
+          opt2Intro: "إذا قمت بإزالة التطبيق أو تعذر عليك تسجيل الدخول، فأرسل بريداً إلكترونياً إلى فريقنا متضمناً التفاصيل أدناه.",
+          tblTo: "إلى",
+          tblSubject: "الموضوع",
+          tblRequired: "البيانات المطلوبة",
+          tblOptional: "بيانات اختيارية",
+          req1: "البريد الإلكتروني أو رقم الهاتف المسجل في الحساب",
+          req2: "نوع الطلب: حذف الحساب بالكامل أو حذف بيانات محددة فقط",
+          optA: "الاسم الكامل",
+          optB: "سبب الحذف",
+          btnEmail: "إرسال طلب الحذف بالبريد",
+          btnCopy: "نسخ البريد الإلكتروني",
+          verifyTitle: "التحقق من الهوية ومدة المعالجة",
+          verifyText: "لحماية حسابك من الطلبات غير المصرح بها، قد نطلب التحقق من ملكية البريد الإلكتروني أو رقم الهاتف المرتبط بالحساب. بعد التحقق، تتم معالجة الطلب خلال <strong>٣٠ يوماً</strong> وسنرسل لك تأكيداً بالبريد الإلكتروني.",
+          dataTitle: "ما الذي يتم حذفه وما قد يُحتفظ به",
+          deletedHeading: "يُحذف نهائياً",
+          del1: "بيانات الملف الشخصي (الاسم، البريد الإلكتروني، رقم الهاتف، والصورة الشخصية)",
+          del2: "بيانات تسجيل الدخول ورموز الجلسات النشطة",
+          del3: "الإشارات المرجعية والملاحظات وسجل الاختبارات والبيانات المتزامنة سحابياً",
+          del4: "ذاكرة التخزين المؤقت المحلية للحساب على الجهاز (عند الحذف من التطبيق)",
+          keptHeading: "قد يُحتفظ به",
+          kept1: "سجلات معاملات طلبات الكتب أو الفواتير أو التبرعات المطلوبة قانونياً (لأغراض الضرائب أو التدقيق أو المحاسبة)",
+          kept2: "تحليلات وبيانات أعطال وسجلات أمنية مجهولة الهوية ومجمّعة لا يمكنها تحديد هويتك",
+          kept3: "السجلات اللازمة لمنع الاحتيال أو الامتثال للقوانين المعمول بها",
+          partialTitle: "حذف بيانات محددة فقط (مع الإبقاء على الحساب)",
+          partialText: 'لحذف بيانات شخصية محددة فقط (مثل الصورة الشخصية أو السجلات المحفوظة أو سجل الملاحظات) دون حذف الحساب بالكامل، أرسل بريداً إلى <a class="inline-link" href="mailto:dailyislam.org@gmail.com,proggafoundationapp@gmail.com?subject=Account%20Deletion%20Request"><bdi dir="ltr">dailyislam.org@gmail.com</bdi></a> بعنوان <bdi dir="ltr"><strong>Account Deletion Request</strong></bdi> وحدد البيانات المطلوب إزالتها. كما يمكنك إيقاف <bdi dir="ltr">Analytics</bdi> و <bdi dir="ltr">Crashlytics</bdi> في أي وقت من <strong>الإعدادات</strong> داخل التطبيق. للتفاصيل الكاملة راجع <a class="inline-link" href="https://privacy.dailyislam.org/" target="_blank" rel="noopener noreferrer">سياسة الخصوصية</a>.',
+          footerCopy: "© ٢٠٢٦ Daily Islam · Progga Foundation",
+          copied: "تم نسخ البريد الإلكتروني",
+          steps: ["١", "٢", "٣", "٤"],
+          langAria: "اللغة",
+          mailtoBody:
+            "السلام عليكم فريق Daily Islam،\n\n" +
+            "أود طلب حذف حسابي / بيانات محددة.\n\n" +
+            "البريد الإلكتروني أو رقم الهاتف المسجل: [اكتب هنا]\n" +
+            "نوع الطلب (حذف الحساب بالكامل / بيانات محددة فقط): [اكتب هنا]\n" +
+            "البيانات المحددة (إن وجدت): [اختياري]\n" +
+            "الاسم الكامل: [اختياري]\n" +
+            "السبب: [اختياري]\n\n" +
+            "يرجى تأكيد التنفيذ بعد التحقق.\n\nشكراً لكم."
+        }
+      };
+
+      function updateMailto(lang) {
+        var btn = document.getElementById("mailtoBtn");
+        btn.href =
+          "mailto:" +
+          EMAIL +
+          "?subject=" +
+          encodeURIComponent(SUBJECT) +
+          "&body=" +
+          encodeURIComponent(i18n[lang].mailtoBody);
+      }
+
+      window.setLang = function (lang) {
+        if (!i18n[lang]) lang = "en";
+        var t = i18n[lang];
+        document.documentElement.lang = lang;
+        document.documentElement.dir = t.dir;
+        document.title = t.pageTitle;
+
+        var nodes = document.querySelectorAll("[data-i18n]");
+        for (var i = 0; i < nodes.length; i++) {
+          var key = nodes[i].getAttribute("data-i18n");
+          if (t[key] !== undefined) {
+            nodes[i].innerHTML = t[key];
+          }
+        }
+
+        var stepEls = document.querySelectorAll("[data-step]");
+        for (var s = 0; s < stepEls.length; s++) {
+          var idx = Number(stepEls[s].getAttribute("data-step"));
+          if (t.steps[idx] !== undefined) stepEls[s].textContent = t.steps[idx];
+        }
+
+        var nav = document.querySelector(".lang-nav");
+        if (nav) nav.setAttribute("aria-label", t.langAria);
+
+        ["en", "bn", "ar"].forEach(function (code) {
+          var btn = document.getElementById("btn-" + code);
+          var active = code === lang;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-pressed", String(active));
+        });
+
+        updateMailto(lang);
+        try {
+          localStorage.setItem("di_delete_page_lang", lang);
+        } catch (e) {}
+      };
+
+      var toastTimer;
+      function showToast(msg) {
+        var el = document.getElementById("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.classList.remove("show");
+        }, 2200);
+      }
+
+      window.copyEmail = function () {
+        var lang = document.documentElement.lang;
+        if (!i18n[lang]) lang = "en";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(EMAIL).then(
+            function () { showToast(i18n[lang].copied); },
+            function () { fallbackCopy(lang); }
+          );
+        } else {
+          fallbackCopy(lang);
+        }
+      };
+
+      function fallbackCopy(lang) {
+        var ta = document.createElement("textarea");
+        ta.value = EMAIL;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "absolute";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(i18n[lang].copied);
+        } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      var initial = "en";
+      try {
+        var saved = localStorage.getItem("di_delete_page_lang");
+        if (saved && i18n[saved]) initial = saved;
+      } catch (e) {}
+      window.setLang(initial);
+    })();
+  </script>
+</body>
+</html>
